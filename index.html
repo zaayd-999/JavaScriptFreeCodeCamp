@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="styles.css" />
+    <title>Weather App</title>
+  </head>
+  <body>
+    <div class="app">
+      <h1>Weather App</h1>
+
+      <div class="custom-select">
+        <select id="selecter">
+          <option value="">📍 Select a city</option>
+          <option value="new york">📍 New York</option>
+          <option value="los angeles">📍 Los Angeles</option>
+          <option value="chicago">📍 Chicago</option>
+          <option value="paris">📍 Paris</option>
+          <option value="tokyo">📍 Tokyo</option>
+          <option value="london">📍 London</option>
+        </select>
+      </div>
+
+      <div class="statistics">
+        <img src="src/weather1.png" id="weather-icon" width="80" height="80" alt="weather icon"/>
+        <div class="temp-block">
+          <span id="main-temperature">--°C</span>
+          <span id="weather-main">--</span>
+        </div>
+      </div>
+
+      <div class="details-grid">
+        <div class="detail-item">
+          <span class="detail-label">Feels Like</span>
+          <span id="feels-like">--°C</span>
+        </div>
+        <div class="detail-item">
+          <span class="detail-label">Humidity</span>
+          <span id="humidity">--%</span>
+        </div>
+        <div class="detail-item">
+          <span class="detail-label">Wind</span>
+          <span id="wind">-- km/h</span>
+        </div>
+        <div class="detail-item">
+          <span class="detail-label">Wind Gust</span>
+          <span id="wind-gust">-- km/h</span>
+        </div>
+      </div>
+
+      <p id="location"></p>
+
+      <button id="get-weather-btn">Get Weather</button>
+    </div>
+    <script src="script.js"></script>
+    <script src="style.js"></script>
+  </body>
+</html>

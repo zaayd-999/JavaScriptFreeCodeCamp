@@ -1,0 +1,184 @@
+@import url('https://fonts.googleapis.com/css2?family=Oswald:wght@200..700&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  font-family: "Oswald", sans-serif;
+  box-sizing: border-box;
+}
+
+body {
+  overflow: hidden;
+  background: #03be9f;
+}
+
+.app {
+  background-image: linear-gradient(135deg, #00d49c, #5b548a);
+  width: 90%;
+  max-width: 470px;
+  color: #fff;
+  border-radius: 20px;
+  padding: 30px 35px;
+  text-align: center;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+h1 {
+  font-size: 26px;
+  font-weight: 600;
+  letter-spacing: 1px;
+}
+
+/* ── Custom select ── */
+.custom-select {
+  position: relative;
+}
+
+.custom-select select {
+  display: none;
+}
+
+.select-selected {
+  color: #fff;
+  padding: 8px 16px;
+  border: 1px solid rgba(255,255,255,0.3);
+  border-radius: 10px;
+  cursor: pointer;
+  background: rgba(255,255,255,0.15);
+}
+
+.select-selected:after {
+  position: absolute;
+  content: "";
+  top: 14px;
+  right: 10px;
+  width: 0;
+  height: 0;
+  border: 6px solid transparent;
+  border-color: #fff transparent transparent transparent;
+}
+
+.select-selected.select-arrow-active:after {
+  border-color: transparent transparent #fff transparent;
+  top: 7px;
+}
+
+.select-items div, .select-selected {
+  color: #fff;
+  padding: 8px 16px;
+  border-bottom: 1px solid rgba(0,0,0,0.1);
+  cursor: pointer;
+}
+
+.select-items {
+  position: absolute;
+  background: rgba(0,0,0,0.75);
+  border-radius: 10px;
+  top: 100%;
+  left: 0;
+  right: 0;
+  z-index: 99;
+  overflow: hidden;
+}
+
+.select-hide { display: none; }
+
+.select-items div:hover, .same-as-selected {
+  background: rgba(255,255,255,0.15);
+}
+
+/* ── Weather icon + main temp ── */
+.statistics {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+  padding: 6px 0;
+}
+
+#weather-icon {
+  width: 80px;
+  height: 80px;
+  object-fit: contain;
+}
+
+.temp-block {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+#main-temperature {
+  font-size: 48px;
+  font-weight: 700;
+  line-height: 1;
+}
+
+#weather-main {
+  font-size: 16px;
+  font-weight: 300;
+  opacity: 0.85;
+  text-transform: capitalize;
+}
+
+/* ── Detail grid ── */
+.details-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+
+.detail-item {
+  background: rgba(255,255,255,0.15);
+  border-radius: 12px;
+  padding: 10px 14px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 2px;
+}
+
+.detail-label {
+  font-size: 11px;
+  font-weight: 300;
+  opacity: 0.75;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.detail-item span:last-child {
+  font-size: 18px;
+  font-weight: 600;
+}
+
+/* ── Location ── */
+#location {
+  font-size: 13px;
+  opacity: 0.8;
+  letter-spacing: 0.3px;
+}
+
+/* ── Button ── */
+#get-weather-btn {
+  background: #5b548a;
+  border: none;
+  border-radius: 20px;
+  padding: 12px 0;
+  width: 100%;
+  color: #fff;
+  font-family: "Oswald", sans-serif;
+  font-size: 16px;
+  letter-spacing: 1px;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+#get-weather-btn:hover {
+  background: #4a4378;
+}
